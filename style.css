@@ -19,3 +19,7 @@
   background: #e7e7e7;
   border: 1px solid #454545;
 }
+
+.hovered {
+  background: #646464;
+}

@@ -6,3 +6,9 @@ for (let i = 0; i < totalSquares; i++) {
   div.classList.add("square");
   container.appendChild(div);
 }
+
+container.addEventListener("mouseover", (e) => {
+  let target = e.target;
+
+  target.classList.add("hovered");
+});
