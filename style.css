@@ -21,7 +21,7 @@
   width: calc(100% / 16);
   flex-grow: 1;
   aspect-ratio: 1 / 1;
-  background: #e7e7e7;
+  background: #efefef;
   border: 1px solid #454545;
 }
 

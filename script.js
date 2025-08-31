@@ -1,5 +1,6 @@
 const newBoardButton = document.querySelector(".new-board");
 const container = document.querySelector(".container");
+const MAX_TILES = 100;
 let tiles = 16;
 let totalSquares = tiles * tiles;
 
@@ -10,10 +11,10 @@ container.addEventListener("mouseover", (e) => {
 
 newBoardButton.addEventListener("click", () => {
   tiles = +prompt("Enter the number of tiles for the board:");
-  if (tiles <= 100) {
+  if (tiles <= MAX_TILES) {
     totalSquares = tiles * tiles;
   } else {
-    totalSquares = 100 * 100;
+    totalSquares = MAX_TILES * MAX_TILES;
   }
 
   setBoard(totalSquares);
@@ -24,7 +25,7 @@ function setBoard(totalTiles) {
   for (let i = 0; i < totalTiles; i++) {
     const div = document.createElement("div");
     div.classList.add("square");
-    tiles = tiles <= 100 ? tiles : 100;  
+    tiles = tiles <= MAX_TILES ? tiles : MAX_TILES;
     div.style.width = `calc(100% / ${tiles})`;
     container.appendChild(div);
   }
