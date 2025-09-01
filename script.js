@@ -1,12 +1,16 @@
 const newBoardButton = document.querySelector(".new-board");
 const container = document.querySelector(".container");
 const MAX_TILES = 100;
+let r, g, b = null;
 let tiles = 16;
 let totalSquares = tiles * tiles;
 
 container.addEventListener("mouseover", (e) => {
+  r = Math.floor(Math.random() * 256);
+  g = Math.floor(Math.random() * 256);
+  b = Math.floor(Math.random() * 256);
   let target = e.target;
-  target.classList.add("hovered");
+  target.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
 });
 
 newBoardButton.addEventListener("click", () => {
